@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Fixed Deposit",
+    "category": "FD",
+    "description": "Secure fixed-return investment option for idle savings with flexible tenures and predictable maturity value.",
+    "best_for": ["idle savings", "capital protection", "emergency fund parking"]
+  },
+  {
+    "name": "SIP Investment Plan",
+    "category": "Investment",
+    "description": "Systematic mutual fund investment route for customers with monthly surplus and long-term wealth goals.",
+    "best_for": ["monthly surplus", "wealth creation", "goal planning"]
+  },
+  {
+    "name": "Premium Credit Card",
+    "category": "Credit Card",
+    "description": "Premium credit card for salaried customers with lifestyle, travel, reward, and milestone benefits.",
+    "best_for": ["salary income", "premium spends", "reward optimization"]
+  },
+  {
+    "name": "Term Insurance Plan",
+    "category": "Insurance",
+    "description": "Term insurance plan designed to protect family expenses and long-term household obligations.",
+    "best_for": ["family expenses", "dependents", "risk protection"]
+  },
+  {
+    "name": "Home Loan",
+    "category": "Loan",
+    "description": "Home financing product for customers preparing for down payment, EMI planning, and property purchase.",
+    "best_for": ["home buyer", "rent replacement", "property goals"]
+  },
+  {
+    "name": "Recurring Deposit",
+    "category": "Deposit",
+    "description": "Disciplined monthly deposit product for customers building short-term savings habits.",
+    "best_for": ["short-term goals", "low risk saving", "monthly discipline"]
+  }
+]

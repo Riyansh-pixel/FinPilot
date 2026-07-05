@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 28% 97%;
+  --foreground: 218 30% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 218 30% 12%;
+  --muted: 205 25% 92%;
+  --muted-foreground: 214 12% 42%;
+  --primary: 202 100% 31%;
+  --primary-foreground: 0 0% 100%;
+  --border: 213 18% 84%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.metric-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+

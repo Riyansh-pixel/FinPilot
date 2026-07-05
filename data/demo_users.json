@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Mehta",
+    "persona": "Young Professional",
+    "age": 27,
+    "city": "Bengaluru"
+  },
+  {
+    "id": 2,
+    "name": "Priya Nair",
+    "persona": "Family Person",
+    "age": 39,
+    "city": "Kochi"
+  },
+  {
+    "id": 3,
+    "name": "Rohan Sharma",
+    "persona": "Home Buyer",
+    "age": 33,
+    "city": "Pune"
+  }
+]
+
